@@ -4,6 +4,7 @@
 
 現在は **AWS × IaC × セキュリティ自動化** を軸に、業務で起きる課題を題材とした成果物を公開しています。
 
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -15,7 +16,8 @@
 
 ---
 
-## <img src="https://api.iconify.design/mdi/trophy-outline.svg" alt="trophy" width="18" /> メインポートフォリオ
+
+## <img src="https://api.iconify.design/noto/trophy.svg" alt="trophy" width="20" /> メインポートフォリオ
 
 ### [aws-master-portfolio](https://github.com/tamina0624-study/aws-master-portfolio)
 
@@ -28,7 +30,7 @@ AWSインフラ設計・IaC（Terraform / CDK）・セキュリティ自動化�
 
 ---
 
-## <img src="https://api.iconify.design/mdi/map-marker-outline.svg" alt="pin" width="18" /> 注目プロジェクト
+## <img src="https://api.iconify.design/noto/round-pushpin.svg" alt="pin" width="20" /> 注目プロジェクト
 
 | プロジェクト | 概要 | 主な技術 |
 |---|---|---|
@@ -40,7 +42,7 @@ AWSインフラ設計・IaC（Terraform / CDK）・セキュリティ自動化�
 
 ---
 
-## <img src="https://api.iconify.design/mdi/tools.svg" alt="wrench" width="18" /> 技術スタック
+## <img src="https://api.iconify.design/noto/hammer-and-wrench.svg" alt="wrench" width="20" /> 技術スタック
 
 | 領域 | 技術 |
 |---|---|
@@ -55,7 +57,7 @@ AWSインフラ設計・IaC（Terraform / CDK）・セキュリティ自動化�
 
 ---
 
-## <img src="https://api.iconify.design/mdi/certificate-outline.svg" alt="certification" width="18" /> 資格
+## <img src="https://api.iconify.design/noto/scroll.svg" alt="certification" width="20" /> 資格
 
 | 区分 | 資格名 | 数・スコア |
 |---|---|---|
@@ -73,7 +75,7 @@ AWSインフラ設計・IaC（Terraform / CDK）・セキュリティ自動化�
 
 ---
 
-## <img src="https://api.iconify.design/mdi/bullhorn-outline.svg" alt="announce" width="18" /> 発信
+## <img src="https://api.iconify.design/noto/megaphone.svg" alt="announce" width="20" /> 発信
 
 学習内容は動画・SNSでも公開しています。
 
